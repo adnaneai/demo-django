@@ -1,0 +1,9 @@
+<h1>Ajouter un produit</h1>
+
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="name" placeholder="Nom"><br>
+    <input type="number" step="0.01" name="price" placeholder="Prix"><br>
+    <textarea name="description" placeholder="Description"></textarea><br>
+    <button type="submit">Enregistrer</button>
+</form>

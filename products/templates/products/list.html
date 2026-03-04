@@ -1,0 +1,11 @@
+<h1>Listes des produits</h1>
+<a href="{% url 'product_create' %}">Ajouter</a>
+<ul>
+    {% for product in products %}
+        <li>
+            {{ product.name }} - {{ product.price }} DH
+            <a href="{% url 'product_update' product.id %}">Modifier</a>
+            <a href="{% url 'product_delete' product.id %}">Supprimer</a>
+        </li>
+    {% endfor %}
+</ul>
